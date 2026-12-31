@@ -1,0 +1,20 @@
+# OpenSCAD boxes: clash renders and logs (make check rebuilds them)
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad: per-user project state, backups, autosaves, locks, caches
+*.kicad_prl
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.lck
+fp-info-cache
+
+# macOS
+.DS_Store
+
+# JetBrains IDE settings (kept on disk, not in git)
+.idea/

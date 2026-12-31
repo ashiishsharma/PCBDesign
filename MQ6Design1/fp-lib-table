@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PowerPack")(type "KiCad")(uri "${KIPRJMOD}/lib/PowerPack.pretty")(options "")(descr "Project-local footprints for the ESP32/18650/T856-C/VL53L0X carrier"))
+)

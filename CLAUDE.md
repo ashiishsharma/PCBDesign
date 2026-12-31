@@ -31,7 +31,7 @@ Docs inside each project:
 - `ORDERING.md` covers ordering from an online PCB maker: what to upload, form settings, order remarks, preview checks, parts to buy.
 - `gerbers/<project>-gerbers.zip` is the upload. It holds the five fab files and deliberately leaves out the `.gbrjob`, which says 2 layers. **`make gerbers` does not rebuild it**: after a board change, re-zip with the command at the end of `ORDERING.md`.
 
-A git repository, pushed to the private GitHub repo `ashiishsharma/PCBDesign`. Commits carry no Claude attribution or `Co-Authored-By` line: the user asked for that. `build/`, `__pycache__/`, `.idea/` (kept on disk) and KiCad's per-user files are ignored; generated boards, gerbers, STLs and previews are committed as deliverables. An earlier project (PowerPack-ToF: ESP32 38-pin + T856-C + 18650) and its snapshot copies were removed.
+A git repository, pushed to the public GitHub repo `ashiishsharma/PCBDesign`: keep personal details out of every committed file. Commits carry no Claude attribution or `Co-Authored-By` line: the user asked for that. `build/`, `__pycache__/`, `.idea/` (kept on disk) and KiCad's per-user files are ignored; generated boards, gerbers, STLs and previews are committed as deliverables. An earlier project (PowerPack-ToF: ESP32 38-pin + T856-C + 18650) and its snapshot copies were removed.
 - In the VL53L0X projects, code comments that mention "Design 2", M1, T856-C or R1/R2 are history.
 - In MQ6Design1, M1 and R1/R2 are real parts (the MQ-6 module and the divider). Comments in its pipeline files copied unchanged from the VL53L0X projects are still history: `fplib.py`'s mention of an M1 turned 90°, and `check_board.py`'s "Design 2".
 
